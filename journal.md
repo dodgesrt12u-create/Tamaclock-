@@ -8,4 +8,4 @@
 ## battery for box
 
 
-![Screenshot_20261223-063406.png]
+![battery box](Screenshot_20261223-063406.png)
