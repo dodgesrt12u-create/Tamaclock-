@@ -7,4 +7,5 @@
 
 ## battery for box
 
-![the image](Screenshot_20261223-063406.png)
+
+(Screenshot_20261223-063406.png)
