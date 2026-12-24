@@ -18,3 +18,5 @@ today I am create the 3d enclosure cut out for display and hole rotary knob Boss
 here I am making the sketch for the screw holes that keep the switch sturdy 
 ![sketch of screw holes](images/Screenshot_20261224-072418.png)
 ![extruding the hole](images/Screenshot_20261224-074243.png)
+
+time spent:- 2h
