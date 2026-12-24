@@ -10,7 +10,7 @@
 
 ![battery box](images/Screenshot_20261223-063406.png)
 
- Total time spent:- 1hour
+**Total time spent:- 1hour**
 
 ## December 24 2026 :- designing the enclosure 
 
@@ -19,4 +19,4 @@ here I am making the sketch for the screw holes that keep the switch sturdy
 ![sketch of screw holes](images/Screenshot_20261224-072418.png)
 ![extruding the hole](images/Screenshot_20261224-074243.png)
 
-Totaltime spent:- 2hours
+**Totaltime spent:- 2hours**
