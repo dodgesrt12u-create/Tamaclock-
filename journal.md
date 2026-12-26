@@ -28,4 +28,6 @@ then created support for display and there is only screw hole for switch so,i  d
 ![](images/23.png)
 ![](images/24.png)
 ![](images/25.png)
+![](images/26.png)
+[](images/27.png)
 
