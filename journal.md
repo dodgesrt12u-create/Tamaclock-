@@ -8,7 +8,7 @@
 
 ![full box](images/Screenshot_20261223-063406.png)
 
-**Total time spent:- 30min**
+**Total time spent:- 30minute**
 
 ## December 24 2026 :- designing the enclosure ##
 
@@ -17,7 +17,7 @@ here I am making the sketch for the screw holes that keep the switch sturdy . an
 ![sketch of screw holes](images/Screenshot_20261224-072418.png)
 ![extruding the hole](images/Screenshot_20261224-074243.png)
 
-**Totaltime spent:- 2hours**
+**Total time spent:- 2hour**
 
 ##December 25 2026:- fully designing the enclosure and and back cover
 
@@ -33,4 +33,9 @@ the challenge was to design in mobile and as i am beginner it took little more t
 The project has no PCB because all components is fixed in seperate place and i designed the schematic for this project in cirkit designer 
 ![](images/tamaclock~2.jpg)
 
+the buzzer I used is passive buzzer mpu 6050 is gyroscope module below display 
+and the display is 1.8inch TFT display and charging module is ip5310 charging plus booster module 5v
+the heart (microcontroller) is esp32 c3 supermini and the below gyro is the rotary encoder.In this project I am using the lipo battery because it is smaller and lighter than the ordinary lithium battery. 
+
+**Total time spent:- 4hour**
 
