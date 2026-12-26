@@ -31,6 +31,6 @@ then created support for display and there is only screw hole for switch so,i  d
 
 the challenge was to design in mobile and as i am beginner it took little more time to design.this clock can be used by everyone a interactive budget clock our home.
 The project has no PCB because all components is fixed in seperate place and i designed the schematic for this project in cirkit designer 
-![](tamaclock~2.jpg)
+![](images/tamaclock~2.jpg)
 
 
