@@ -25,7 +25,7 @@ first assemble the components in the enclosure then connect them using jumper wi
 
 Also available in.csv format in BOM.csv!
 
-
+EXPAND TO VIEW THE BOM 
 <details>
 <summary><b>📦  Bill of Materials (BOM)</b></summary>
 
@@ -62,3 +62,11 @@ Also available in.csv format in BOM.csv!
 | **GRAND TOTAL** | **₹1,710.67** |
 
 </details>
+
+
+
+
+## CREDITS ##
+ ONSHAPE APP
+ CIRKIT DESIGNER 
+ 
