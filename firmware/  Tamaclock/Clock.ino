@@ -1187,7 +1187,7 @@ if (happy && now >= happyUntil) {
 
     drawUI();
 
-}
+  }
     manageBacklight()
     
     if (now - lastNtp >= 21600000UL)
@@ -1198,5 +1198,7 @@ if (happy && now >= happyUntil) {
     lastNtp = millis();
 
     readClock();
+  }
+}
 
     
