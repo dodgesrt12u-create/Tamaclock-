@@ -14,8 +14,8 @@
 
 ## December 24 2026 :- designing the enclosure 
 
-today I am create the 3d enclosure cut out for display and hole rotary knob Boss screw holes hold everything sturdy
-here I am making the sketch for the screw holes that keep the switch sturdy 
+today I am create the 3d enclosure cut out for display and hole rotary knob .Boss screw holes hold everything sturdy
+here I am making the sketch for the screw holes that keep the switch sturdy . and I chamfer the corners to look like retro style the dimensions of box is 100mm×70mm×40mm
 ![sketch of screw holes](images/Screenshot_20261224-072418.png)
 ![extruding the hole](images/Screenshot_20261224-074243.png)
 
@@ -23,5 +23,9 @@ here I am making the sketch for the screw holes that keep the switch sturdy
 
 ##December 25 2026:- fully designing the enclosure and and back cover
 
-today I first drawn a cradle for charging module but I changed the mind to use another module without cradle
-then 
+today I first drawn a cradle for charging module but I changed my  mind to use another module without cradle
+then created support for display and there is only screw hole for switch so,i  draw and extruded the another hole and i made support for C3 supermini finally i draw the back cover with screws 
+![](images/23.png)
+![](images/24.png)
+![](images/25.png)
+
