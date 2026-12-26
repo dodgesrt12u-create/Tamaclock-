@@ -5,9 +5,13 @@ MPU6050 3-Axis Gyroscope Accelerometer Sensor Module,Sensor,1,127,127,https://qu
 DS3231 RTC Module Without Coin Cell AT24C32,RTC,1,266,266,https://quartzcomponents.com/products/ds3231-rtc-module,Quartz Components,I2C address 0x68
 Rotary Encoder Module KY-040,Input,1,49,49,https://robocraze.com/products/rotary-encoder-module,Robocraze,Menu control
 PCB Mounted Passive Buzzer Module,Audio,1,29,29,https://robu.in/product/pcb-mounted-passive-buzzer-module/,Robu,Alarm sound
-IP5310 5V 3A Lithium Battery Charging Boost Module,Power,1,131,131,https://robu.in/product/ip5310-5v-3a-lithium-battery-charging-boost-module/,Robu,Verify battery compatibility
-3.7V 5000mAh Li-Po Rechargeable Battery 805060,Power,1,315,315,https://quartzcomponents.com/collections/lithium-polymer-cells?page=2,Quartz Components,Protected single-cell battery
-Slide Switch SS-12D00 1P2T,Power,1,1.61,1.61,https://robu.in/,Robu,Exact product URL not verified
-100nF 50V Disc Capacitor,Passive Component,2,1.03,2.06,https://robu.in/,Robu,Exact product URL not verified
-Female to Female Jumper Wires Set of 40,Connection,2,50,100,https://quartzcomponents.com/collections/wires-cables/products/female-to-female-connecting-wires-jumper-wires-set-of-40,Quartz Components,Two sets of 40 wires
+IP5310 5V 3A Lithium Battery Charging Boost Module,Power,1,131,131,https://robu.in/product/ip5310-5v-3a-lithium-battery-charging-boost-module/,Robu,Verify compatibility
+3.7V 5000mAh Li-Po Rechargeable Battery 805060,Power,1,315,315,https://quartzcomponents.com/collections/lithium-polymer-cells?page=2,Quartz Components,Verify protection and compatibility
+Slide Switch SS-12D00 1P2T,Power,1,1.61,1.61,https://robu.in/,Robu,Exact product URL to verify
+100nF 50V Disc Capacitor,Passive Component,2,1.03,2.06,https://robu.in/,Robu,Two capacitors
+Female to Female Jumper Wires Set of 40,Connection,2,50,100,https://quartzcomponents.com/collections/wires-cables/products/female-to-female-connecting-wires-jumper-wires-set-of-40,Quartz Components,Two sets
 40 Pin Straight Female Header Pins,Connector,1,12,12,https://quartzcomponents.com/products/40-pin-straight-female-berg-strips?_pos=1&_sid=dd46141d1&_ss=r,Quartz Components,40-pin strip
+Shipping - Robu,Shipping,1,,,https://robu.in,Robu,Enter checkout shipping amount
+Shipping - Quartz Components,Shipping,1,,,https://quartzcomponents.com,Quartz Components,Enter checkout shipping amount
+Shipping - Robocraze,Shipping,1,,,https://robocraze.com,Robocraze,Enter checkout shipping amount
+GRAND TOTAL,Total,,,,,,Component subtotal plus all shipping charges
