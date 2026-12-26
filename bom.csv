@@ -1,0 +1,13 @@
+Part,Type,Quantity,Unit price (INR),Line total (INR),Link,Vendor,Notes
+ESP32-C3 Super Mini Development Board HW-466AB,Microcontroller,1,248,248,https://quartzcomponents.com/collections/nodemcu-esp/products/esp32-c3-super-mini-development-board-with-soldered-headers-hw-466ab,Quartz Components,Main controller
+1.8 Inch TFT LCD Module 128x160 with 4 IO,Display,1,282,282,https://robu.in/product-tag/128x160/,Robu,ST7735 SPI display
+MPU6050 3-Axis Gyroscope Accelerometer Sensor Module,Sensor,1,127,127,https://quartzcomponents.com/collections/all/products/mpu6050-gyroscope-accelerometer-sensor,Quartz Components,AD0 HIGH for address 0x69
+DS3231 RTC Module Without Coin Cell AT24C32,RTC,1,266,266,https://quartzcomponents.com/products/ds3231-rtc-module,Quartz Components,I2C address 0x68
+Rotary Encoder Module KY-040,Input,1,49,49,https://robocraze.com/products/rotary-encoder-module,Robocraze,Menu control
+PCB Mounted Passive Buzzer Module,Audio,1,29,29,https://robu.in/product/pcb-mounted-passive-buzzer-module/,Robu,Alarm sound
+IP5310 5V 3A Lithium Battery Charging Boost Module,Power,1,131,131,https://robu.in/product/ip5310-5v-3a-lithium-battery-charging-boost-module/,Robu,Verify battery compatibility
+3.7V 5000mAh Li-Po Rechargeable Battery 805060,Power,1,315,315,https://quartzcomponents.com/collections/lithium-polymer-cells?page=2,Quartz Components,Protected single-cell battery
+Slide Switch SS-12D00 1P2T,Power,1,1.61,1.61,https://robu.in/,Robu,Exact product URL not verified
+100nF 50V Disc Capacitor,Passive Component,2,1.03,2.06,https://robu.in/,Robu,Exact product URL not verified
+Female to Female Jumper Wires Set of 40,Connection,2,50,100,https://quartzcomponents.com/collections/wires-cables/products/female-to-female-connecting-wires-jumper-wires-set-of-40,Quartz Components,Two sets of 40 wires
+40 Pin Straight Female Header Pins,Connector,1,12,12,https://quartzcomponents.com/products/40-pin-straight-female-berg-strips?_pos=1&_sid=dd46141d1&_ss=r,Quartz Components,40-pin strip
