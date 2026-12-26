@@ -9,6 +9,11 @@ Here this is the 3d enclosure that hold the components it is made in retro style
 
 
 ![SCreenshot on onshape](CAD/Screenshot_20261226-102555~2.jpg)
+![](CAD/Screenshot_20261226-110133~2.jpg)
+![](CAD/Screenshot_20261226-110122~2.jpg)
 
 
-## schematic ##
+## SCHEMATIC ##
+
+Since, the project has no PCB.Here is the schematic diagram 
+
