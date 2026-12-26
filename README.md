@@ -13,6 +13,13 @@ Here this is the 3d enclosure that hold the components it is made in retro style
 ![](CAD/Screenshot_20261226-110122~2.jpg)
 
 
+## 3D CAD Design
+
+The clock enclosure was designed using Onshape.
+
+[View 3D CAD Model](https://cad.onshape.com/documents/05401163ff1fed53e3d041bc/w/fe1b756e1a4ec955db7236b1/e/e03274ce20304313a9ac5d0b)
+
+
 ## SCHEMATIC ##
 
 Since, the project has no PCB.Here is the schematic diagram 
