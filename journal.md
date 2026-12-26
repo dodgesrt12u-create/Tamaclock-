@@ -37,5 +37,9 @@ the buzzer I used is passive buzzer mpu 6050 is gyroscope module
 and the display is 1.8inch TFT display and charging module is ip5310 charging plus booster module 5v
 the heart (microcontroller) is esp32 c3 supermini and the gyro is the rotary encoder.In this project I am using the lipo battery because it is smaller and lighter than the ordinary lithium battery. 
 
-**Total time spent:- 4hour**
+
+
+
+
+**Total time spent:- 3hour**
 
