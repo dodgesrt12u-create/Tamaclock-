@@ -25,20 +25,40 @@ first assemble the components in the enclosure then connect them using jumper wi
 
 Also available in.csv format in BOM.csv!
 
-Part,Type,Quantity,Unit price (INR),Line total (INR),Link,Vendor,Funding,Notes
-ESP32-C3 Super Mini Development Board HW-466AB,Part,1,248.00,248.00,https://quartzcomponents.com/collections/nodemcu/esp32-c3-super-mini-development-board-with-soldered-headers-hw-466ab,Quartz Components,Grant,Main controller
-1.8 Inch TFT LCD Module 128x160 with 4 IO,Part,1,282.00,282.00,https://robu.in/product-tag/128x160/,Robu,Grant,ST7735 SPI display
-MPU6050 3-Axis Gyroscope Accelerometer Sensor Module,Part,1,127.00,127.00,https://quartzcomponents.com/collections/all/products/mpu6050-gyroscope-accelerometer-sensor,Quartz Components,Grant,AD0 HIGH for address 0x69
-DS3231 RTC Module Without Coin Cell AT24C32,Part,1,266.00,266.00,https://quartzcomponents.com/products/ds3231-rtc-module,Quartz Components,Grant,I2C address 0x68
-Rotary Encoder Module KY-040,Part,1,49.00,49.00,https://robocraze.com/products/rotary-encoder-module,Robocraze,Grant,Menu control
-PCB Mounted Passive Buzzer Module,Part,1,29.00,29.00,https://robu.in/product/pcb-mounted-passive-buzzer-module/,Robu,Grant,Alarm sound
-IP5310 5V 3A Lithium Battery Charging Boost Module,Part,1,131.00,131.00,https://robu.in/product/ip5310-5v-3a-lithium-battery-charging-boost-module/,Robu,Grant,Verify battery compatibility
-3.7V 5000mAh Li-Po Rechargeable Battery 805060,Part,1,315.00,315.00,https://quartzcomponents.com/collections/lithium-polymer-cells?page=2,Quartz Components,Grant,Verify protection and compatibility
-Slide Switch SS-12D00 1P2T,Part,1,1.61,1.61,https://robu.in/product/1-month-warranty-255/?gad_source=1&gad_campaignid=17427802703&gclid=Cj0KCQiAxbjZBhCtARIsAKOx9-7w1fGF4G64e0-gpGzcLk2TBW_hNXnVSLjGRkbHSpp8G-wzuTvgPHMaAhGGEALw_wcB,Robu,Grant,Exact product link to verify
-100nF 50V Disc Capacitor,Part,2,1.03,2.06,https://robu.in/product/100nf-50v-disc-capacitor/?gad_source=1&gad_campaignid=17427802703&gclid=Cj0KCQiAxbjZBhCtARIsAKOx9-4s8cm7VfAILu3scuPYpEF3Pj-aGNlBqWsWr6A8ytu7oqKjwepQYyEaAswxEALw_wcB,Robu,Grant,Two capacitors
-Female to Female Jumper Wires Set of 40,Part,2,50.00,100.00,https://quartzcomponents.com/collections/wires-cables/products/female-to-female-connecting-wires-jumper-wires-set-of-40,Quartz Components,Grant,Two sets
-40 Pin Straight Female Header Pins,Part,1,12.00,12.00,https://quartzcomponents.com/products/40-pin-straight-female-berg-strips?_pos=1&_sid=dd46141d1&_ss=r,Quartz Components,Grant,40-pin strip
-Shipping - Robu,Shipping,1,50.00,50.00,https://robu.in/product/100nf-50v-disc-capacitor/?gad_source=1&gad_campaignid=17427802703&gclid=Cj0KCQiAxbjZBhCtARIsAKOx9-4s8cm7VfAILu3scuPYpEF3Pj-aGNlBqWsWr6A8ytu7oqKjwepQYyEaAswxEALw_wcB,Robu,Grant,Shipping charge
-Shipping - Quartz Components,Shipping,1,49.00,49.00,https://quartzcomponents.com,Quartz Components,Grant,Shipping charge
-Shipping - Robocraze,Shipping,1,49.00,49.00,https://robocraze.com,Robocraze,Grant,Shipping charge
-Total,,,,1710.67,,,,
+
+<details>
+<summary><b>📦  Bill of Materials (BOM)</b></summary>
+
+| Component | Qty | Unit Price | Total | Vendor |
+|---|---:|---:|---:|---|
+| ESP32-C3 Super Mini HW-466AB | 1 | ₹248.00 | ₹248.00 | Quartz Components |
+| 1.8" TFT LCD 128×160 | 1 | ₹282.00 | ₹282.00 | Robu |
+| MPU6050 Sensor Module | 1 | ₹127.00 | ₹127.00 | Quartz Components |
+| DS3231 RTC Module | 1 | ₹266.00 | ₹266.00 | Quartz Components |
+| KY-040 Rotary Encoder | 1 | ₹49.00 | ₹49.00 | Robocraze |
+| Passive Buzzer Module | 1 | ₹29.00 | ₹29.00 | Robu |
+| IP5310 Charging Boost Module | 1 | ₹131.00 | ₹131.00 | Robu |
+| 3.7V 5000mAh Li-Po Battery | 1 | ₹315.00 | ₹315.00 | Quartz Components |
+| SS-12D00 Slide Switch | 1 | ₹1.61 | ₹1.61 | Robu |
+| 100nF 50V Disc Capacitor | 2 | ₹1.03 | ₹2.06 | Robu |
+| Female-to-Female Jumper Wires | 2 | ₹50.00 | ₹100.00 | Quartz Components |
+| 40-Pin Straight Female Header | 1 | ₹12.00 | ₹12.00 | Quartz Components |
+
+### Shipping Charges
+
+| Vendor | Shipping |
+|---|---:|
+| Robu | ₹50.00 |
+| Quartz Components | ₹49.00 |
+| Robocraze | ₹49.00 |
+| **Total Shipping** | **₹148.00** |
+
+### Project Cost
+
+| Description | Amount |
+|---|---:|
+| Component Subtotal | ₹1,562.67 |
+| Shipping | ₹148.00 |
+| **GRAND TOTAL** | **₹1,710.67** |
+
+</details>
