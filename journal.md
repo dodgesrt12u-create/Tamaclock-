@@ -19,7 +19,7 @@ here I am making the sketch for the screw holes that keep the switch sturdy . an
 
 **Total time spent:- 2hour**
 
-##December 25 2026:- fully designing the enclosure and and back cover
+## December 25 2026:- fully designing the enclosure and and back cover ##
 
 today I first drawn a cradle for charging module but I changed my  mind to use another module without cradle
 then created support for display and there is only screw hole for switch so,i  draw and extruded the another hole and i made support for C3 supermini finally i draw the back cover with screws 
