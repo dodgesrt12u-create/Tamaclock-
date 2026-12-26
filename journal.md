@@ -1,4 +1,4 @@
-## December 23 2026 :- starting the project ##
+## December 23 2026:- starting the project ##
 
  Today I started the my tamaclock project inspired by tamagotchi clock instead having boring desk clock.
  first I started with the 3d enclosure making I have no pc or laptop so I will design the pcb  enclosure in my phone.
@@ -10,7 +10,7 @@
 
 **Total time spent:- 30minute**
 
-## December 24 2026 :- designing the enclosure ##
+## December 24 2026:- designing the enclosure ##
 
 today I am create the 3d enclosure cut out for display and hole rotary knob .Boss screw holes hold everything sturdy
 here I am making the sketch for the screw holes that keep the switch sturdy . and I chamfer the corners to look like retro style the dimensions of box is 100mm×70mm×40mm
@@ -36,10 +36,6 @@ The project has no PCB because all components is fixed in seperate place and i d
 the buzzer I used is passive buzzer mpu 6050 is gyroscope module
 and the display is 1.8inch TFT display and charging module is ip5310 charging plus booster module 5v
 the heart (microcontroller) is esp32 c3 supermini and the gyro is the rotary encoder.In this project I am using the lipo battery because it is smaller and lighter than the ordinary lithium battery. 
-
-
-
-
 
 **Total time spent:- 3hour**
 
